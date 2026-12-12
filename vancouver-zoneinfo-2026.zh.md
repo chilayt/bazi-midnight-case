@@ -32,4 +32,4 @@ python compare-vancouver-tzdata.py wheels/tzdata-2025.3-py2.py3-none-any.whl whe
 | 2026-03-08 02:30 | 无 | 无 |
 | 2026-11-01 01:30 | 08:30 和 09:30 | 08:30 |
 
-我在维护 Bazi Diff 时遇到了这个问题。网页里的虚构算例填的是第二行的**当地** `01:30`，可直接核对 UTC−07:00 和唯一偏移。文中的 `09:30 UTC` 则用于测试从 UTC 转为当地时间的反方向。 [打开同一温哥华算例](https://bazi-diff.pages.dev/chart/zh-hans/?example=vancouver-clock&utm_source=github_case&utm_medium=reference&utm_campaign=python_zoneinfo_vancouver#comparison) · [用浏览器和 Node.js 复查](vancouver-timezone-2026.zh.md)
+我在维护 Bazi Diff 时遇到了这个问题。网页里的虚构算例填的是第二行的**当地** `01:30`，可直接核对 UTC−07:00 和唯一偏移。文中的 `09:30 UTC` 则用于测试从 UTC 转为当地时间的反方向。 [打开同一温哥华算例](https://bazi.speechendings.com/chart/zh-hans/?example=vancouver-clock&utm_source=github_case&utm_medium=reference&utm_campaign=python_zoneinfo_vancouver#comparison) · [用浏览器和 Node.js 复查](vancouver-timezone-2026.zh.md)

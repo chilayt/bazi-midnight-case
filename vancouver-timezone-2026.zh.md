@@ -39,4 +39,4 @@ for (const instant of [
 
 转换的反方向也值得测。输入温哥华当地 `2026-11-01 01:30`，旧规则会把它视作重复时刻，给出两个可能的 UTC 偏移。现行规则只对应 `08:30 UTC`，此时偏移是 UTC−07:00。3 月 8 日当地 `02:30` 则在向前拨钟时被跳过。
 
-Bazi Diff 用出生地的当地钟表时间排盘。在正式站选择 **Vancouver**，输入虚构日期 **2026-11-01 01:30**，可以看到 UTC−07:00，也不会出现选择重复时刻的提示。把输入改成 **2000-01-15 12:00**，页面仍显示当时的 UTC−08:00。日常维护时，在固定输入上分别验证「一对一」「重复」和「跳过」三种情形，比只核对今天的偏移更容易发现回归。 [用排盘表单复查](https://bazi-diff.pages.dev/chart/?utm_source=github_case&utm_medium=reference&utm_campaign=vancouver_timezone#compare)
+Bazi Diff 用出生地的当地钟表时间排盘。在正式站选择 **Vancouver**，输入虚构日期 **2026-11-01 01:30**，可以看到 UTC−07:00，也不会出现选择重复时刻的提示。把输入改成 **2000-01-15 12:00**，页面仍显示当时的 UTC−08:00。日常维护时，在固定输入上分别验证「一对一」「重复」和「跳过」三种情形，比只核对今天的偏移更容易发现回归。 [用排盘表单复查](https://bazi.speechendings.com/chart/?utm_source=github_case&utm_medium=reference&utm_campaign=vancouver_timezone#compare)

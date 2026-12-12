@@ -12,9 +12,9 @@
 
 ## 在浏览器复跑
 
-1. 打开 [Bazi Diff 中文立春算例](https://bazi-diff.pages.dev/chart/zh-hans/?example=solar-term&utm_source=github_case&utm_medium=reference&utm_campaign=lichun_2024#comparison)，展开「查看英文排盘规则对照」。
+1. 打开 [Bazi Diff 中文立春算例](https://bazi.speechendings.com/chart/zh-hans/?example=solar-term&utm_source=github_case&utm_medium=reference&utm_campaign=lichun_2024#comparison)，展开「查看英文排盘规则对照」。
 2. 第 1、2 列以节气日期取年、月柱，第 3 列以交节时刻取年、月柱。要比较 16:26 与 16:28，填入对应时刻、关闭真太阳时，再排一次。
-3. 用 [中文对照指南](https://bazi-diff.pages.dev/guides/why-bazi-calculators-disagree/zh-hans/?utm_source=github_case&utm_medium=reference&utm_campaign=lichun_2024#solar-term) 查看其他柱变化时应核对的设置。
+3. 用 [中文对照指南](https://bazi.speechendings.com/guides/why-bazi-calculators-disagree/zh-hans/?utm_source=github_case&utm_medium=reference&utm_campaign=lichun_2024#solar-term) 查看其他柱变化时应核对的设置。
 
 ## 对照来源
 
