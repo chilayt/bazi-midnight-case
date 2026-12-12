@@ -4,27 +4,27 @@
 
 Pick a chart to run with fictional birth data. Each example opens in the browser and needs no account.
 
-- **Zi Wei Dou Shu** · [Open the English twelve-palace chart](https://bazi-diff.pages.dev/tools/ziwei/en/?example=demo&utm_source=github_case&utm_medium=reference&utm_campaign=ziwei_career_example#ziwei-result). Find the Career Palace and its two major stars.
-- **BaZi Day Master and work style** · [Read the example chart](https://bazi-diff.pages.dev/chart/?example=zodiac&utm_source=github_case&utm_medium=reference&utm_campaign=career_example#comparison). Find the Day Master and the free work-style interpretation drawn from the chart.
-- **Comparing two job offers** · [See a sample career report and two interview questions](https://bazi-diff.pages.dev/sample-report/career/?utm_source=github_case&utm_medium=reference&utm_campaign=en_career_sample). Follow a fictional candidate who uses a BaZi work-style prompt to check how each team works. If you have tried the free reading, [tell us which part you would use](https://github.com/chilayt/bazi-midnight-case/issues/2).
-- **Spouse Palace with no major star** · [Compare two fictional charts](https://bazi-diff.pages.dev/guides/relationship-reflection/?utm_source=github_case&utm_medium=reference&utm_campaign=spouse_palace_example#relationship-empty-star). The two Ox-hour charts are one day apart. Both show the Spouse Palace at Mao, with different major-star entries. [Share what you noticed](https://github.com/chilayt/bazi-midnight-case/issues/2).
-- **Date only** · [Compare a full day of possible birth times](https://bazi-diff.pages.dev/chart/?time=range&example=date&utm_source=github_case&utm_medium=reference&utm_campaign=date_only_example#compare). See which pillars stay fixed and which depend on the time.
+- **Zi Wei Dou Shu** · [Open the English twelve-palace chart](https://bazi.speechendings.com/tools/ziwei/en/?example=demo&utm_source=github_case&utm_medium=reference&utm_campaign=ziwei_career_example#ziwei-result). Find the Career Palace and its two major stars.
+- **BaZi Day Master and work style** · [Read the example chart](https://bazi.speechendings.com/chart/?example=zodiac&utm_source=github_case&utm_medium=reference&utm_campaign=career_example#comparison). Find the Day Master and the free work-style interpretation drawn from the chart.
+- **Comparing two job offers** · [See a sample career report and two interview questions](https://bazi.speechendings.com/sample-report/career/?utm_source=github_case&utm_medium=reference&utm_campaign=en_career_sample). Follow a fictional candidate who uses a BaZi work-style prompt to check how each team works. If you have tried the free reading, [tell us which part you would use](https://github.com/chilayt/bazi-midnight-case/issues/2).
+- **Spouse Palace with no major star** · [Compare two fictional charts](https://bazi.speechendings.com/guides/relationship-reflection/?utm_source=github_case&utm_medium=reference&utm_campaign=spouse_palace_example#relationship-empty-star). The two Ox-hour charts are one day apart. Both show the Spouse Palace at Mao, with different major-star entries. [Share what you noticed](https://github.com/chilayt/bazi-midnight-case/issues/2).
+- **Date only** · [Compare a full day of possible birth times](https://bazi.speechendings.com/chart/?time=range&example=date&utm_source=github_case&utm_medium=reference&utm_campaign=date_only_example#compare). See which pillars stay fixed and which depend on the time.
 
-[See what BaZi and Zi Wei Dou Shu show for the same fictional birthday](https://bazi-diff.pages.dev/guides/ziwei-career-palace/?utm_source=github_case&utm_medium=reference&utm_campaign=career_comparison#bazi-or-ziwei).
+[See what BaZi and Zi Wei Dou Shu show for the same fictional birthday](https://bazi.speechendings.com/guides/ziwei-career-palace/?utm_source=github_case&utm_medium=reference&utm_campaign=career_comparison#bazi-or-ziwei).
 
-New to these traditions? [Compare BaZi and Western birth charts](https://bazi-diff.pages.dev/guides/bazi-vs-western-astrology/?utm_source=github_case&utm_medium=reference&utm_campaign=bazi_western_guide) to see their different layouts and try a fictional BaZi example. The guide does not calculate a Western chart.
+New to these traditions? [Compare BaZi and Western birth charts](https://bazi.speechendings.com/guides/bazi-vs-western-astrology/?utm_source=github_case&utm_medium=reference&utm_campaign=bazi_western_guide) to see their different layouts and try a fictional BaZi example. The guide does not calculate a Western chart.
 
 ## BaZi around midnight · a reproducible Four Pillars case
 
 A fictional birth-time range in New York shows how a midnight boundary can affect a BaZi chart. For February 4–5, 1994, from 23:40 to 00:10 local time, the year and month pillars stayed consistent in all five Bazi Diff settings. The day and hour pillars had two possible values each. At 00:10 all five settings gave Ren (Yang Water) as the Day Master.
 
-[Run the exact example in Bazi Diff](https://bazi-diff.pages.dev/chart/?time=range&example=range&utm_source=github_case&utm_medium=reference&utm_campaign=midnight_case#compare). You can open **See the checks for 3 time windows** to reproduce the table.
+[Run the exact example in Bazi Diff](https://bazi.speechendings.com/chart/?time=range&example=range&utm_source=github_case&utm_medium=reference&utm_campaign=midnight_case#compare). You can open **See the checks for 3 time windows** to reproduce the table.
 
 [Download the 22-second video walkthrough](https://github.com/chilayt/bazi-midnight-case/releases/download/midnight-demo-v1/Bazi-Diff-Birth-Time-Demo.mp4).
 
-[Read the work-style interpretation of this same case](https://bazi-diff.pages.dev/guides/bazi-career-reading/?utm_source=github_case&utm_medium=reference&utm_campaign=career_reading#rough-time), or [read it in Chinese](https://bazi-diff.pages.dev/guides/bazi-career-reading/zh-hans/?utm_source=github_case&utm_medium=reference&utm_campaign=career_reading#rough-time). The month stem stays fixed. A change in the Day Master changes how the two stems relate and which work prompt the tool shows.
+[Read the work-style interpretation of this same case](https://bazi.speechendings.com/guides/bazi-career-reading/?utm_source=github_case&utm_medium=reference&utm_campaign=career_reading#rough-time), or [read it in Chinese](https://bazi.speechendings.com/guides/bazi-career-reading/zh-hans/?utm_source=github_case&utm_medium=reference&utm_campaign=career_reading#rough-time). The month stem stays fixed. A change in the Day Master changes how the two stems relate and which work prompt the tool shows.
 
-If you only know the birth date, [run a full-day comparison](https://bazi-diff.pages.dev/chart/?time=range&example=date&utm_source=github_case&utm_medium=reference&utm_campaign=date_only#compare). This fictional June 15, 1990 case in New York checks 1,440 possible clock minutes. The year and month pillars stay the same, and three Day Masters are possible. [中文全天算例](https://bazi-diff.pages.dev/chart/?time=range&example=date&reading=zh&utm_source=github_case&utm_medium=reference&utm_campaign=date_only_zh#compare)。
+If you only know the birth date, [run a full-day comparison](https://bazi.speechendings.com/chart/?time=range&example=date&utm_source=github_case&utm_medium=reference&utm_campaign=date_only#compare). This fictional June 15, 1990 case in New York checks 1,440 possible clock minutes. The year and month pillars stay the same, and three Day Masters are possible. [中文全天算例](https://bazi.speechendings.com/chart/?time=range&example=date&reading=zh&utm_source=github_case&utm_medium=reference&utm_campaign=date_only_zh#compare)。
 
 ## A Day Master exercise for lessons and reference pages
 
@@ -36,9 +36,9 @@ If you only know the birth date, [run a full-day comparison](https://bazi-diff.p
 
 Compare the Spouse Palace branch and main stars for four fictional clock times with iztro 2.6.5. The case includes browser and Node.js instructions. [中文紫微夫妻宫复算](ziwei-spouse-palace.zh.md)
 
-[Try the English Spouse Palace example](https://bazi-diff.pages.dev/tools/ziwei/en/?utm_source=github_case&utm_medium=reference&utm_campaign=ziwei_spouse_case#ziwei-hour-title). On the same fictional date, Ox hour gives Mao with Tai Yang and Tian Liang, and Horse hour gives Xu with Po Jun. Both charts can be calculated in the browser.
+[Try the English Spouse Palace example](https://bazi.speechendings.com/tools/ziwei/en/?utm_source=github_case&utm_medium=reference&utm_campaign=ziwei_spouse_case#ziwei-hour-title). On the same fictional date, Ox hour gives Mao with Tai Yang and Tian Liang, and Horse hour gives Xu with Po Jun. Both charts can be calculated in the browser.
 
-The [English Career Palace guide](https://bazi-diff.pages.dev/guides/ziwei-career-palace/?utm_source=github_case&utm_medium=reference&utm_campaign=ziwei_career_guide) uses the same fictional date to show a palace with and without major stars. Both examples run in the [English Zi Wei Dou Shu calculator](https://bazi-diff.pages.dev/tools/ziwei/en/?utm_source=github_case&utm_medium=reference&utm_campaign=ziwei_en); you can also enter your own known birth-hour interval.
+The [English Career Palace guide](https://bazi.speechendings.com/guides/ziwei-career-palace/?utm_source=github_case&utm_medium=reference&utm_campaign=ziwei_career_guide) uses the same fictional date to show a palace with and without major stars. Both examples run in the [English Zi Wei Dou Shu calculator](https://bazi.speechendings.com/tools/ziwei/en/?utm_source=github_case&utm_medium=reference&utm_campaign=ziwei_en); you can also enter your own known birth-hour interval.
 
 [Check a lunar leap-month birthday](ziwei-lunar-leap-month.md#english) with a calendar reference and a reproducible Zi Wei chart.
 
@@ -55,7 +55,7 @@ The [English Career Palace guide](https://bazi-diff.pages.dev/guides/ziwei-caree
 | Feb 5, 00:00–00:09 | Late Zi with midnight day change | Almanac midnight; Early Zi; Exact solar terms; True solar time |
 | Feb 5, 00:10 | — | All five settings above |
 
-The setting names are the labels Bazi Diff displays. Other tools may package their rules differently. Agreement is specific to the input interval and settings checked. The example is fictional and contains no personal birth data. See the [rule comparison guide](https://bazi-diff.pages.dev/guides/why-bazi-calculators-disagree/) for the related clock and day-change conventions.
+The setting names are the labels Bazi Diff displays. Other tools may package their rules differently. Agreement is specific to the input interval and settings checked. The example is fictional and contains no personal birth data. See the [rule comparison guide](https://bazi.speechendings.com/guides/why-bazi-calculators-disagree/) for the related clock and day-change conventions.
 
 If you maintain a BaZi tool, can you reproduce this input and share the rule labels, software version, clock basis and day-change convention you used? Which setting would you document first to make differences easier to explain? [Share your observations in the open trial](https://github.com/chilayt/bazi-midnight-case/issues/1) using just the fictional inputs.
 
@@ -121,11 +121,11 @@ python verify-civil-day-pillars.py
 
 欢迎用自己的排盘工具复算这个虚构案例，并在[公开试用帖](https://github.com/chilayt/bazi-midnight-case/issues/1)分享所用的规则和结果。可以附上工具版本、钟表时间或太阳时口径，以及换日界线。
 
-[不知道出生时辰怎么排八字？阅读中文指南](https://bazi-diff.pages.dev/guides/bazi-without-exact-birth-time/zh-hans/?utm_source=github_case&utm_medium=reference&utm_campaign=unknown_birth_time_zh)
+[不知道出生时辰怎么排八字？阅读中文指南](https://bazi.speechendings.com/guides/bazi-without-exact-birth-time/zh-hans/?utm_source=github_case&utm_medium=reference&utm_campaign=unknown_birth_time_zh)
 
 ### 同一张盘，为什么会有两条工作解读？
 
-这个时段的月干都是丙。日干为辛时，月干相对日干为正官，解读会问明确的职责怎样影响你的工作。日干为壬时，这个关系变成偏财，解读会问你是否更喜欢成果可衡量的工作。[打开中文试算，查看两条解读和盘面依据](https://bazi-diff.pages.dev/chart/?time=range&example=range&reading=zh&utm_source=github_case&utm_medium=reference&utm_campaign=career_reading_zh#compare)。
+这个时段的月干都是丙。日干为辛时，月干相对日干为正官，解读会问明确的职责怎样影响你的工作。日干为壬时，这个关系变成偏财，解读会问你是否更喜欢成果可衡量的工作。[打开中文试算，查看两条解读和盘面依据](https://bazi.speechendings.com/chart/?time=range&example=range&reading=zh&utm_source=github_case&utm_medium=reference&utm_campaign=career_reading_zh#compare)。
 
 ### 温哥华的时区数据复查
 
